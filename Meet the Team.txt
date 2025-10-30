@@ -1,0 +1,43 @@
+<!Doctype HTML>
+<HTML>
+<head>
+<title> Meet the Team!</Title>
+ <link rel="stylesheet" href="styles2.css">
+<link rel="icon" type="image/x-icon" href="Images/favicon.ico">
+</head>
+
+ <body>
+
+<ul>
+<li><a href="Index2.html">Home</a></li>
+<li><a href="Meet The Team.html">Meet the Team</a></li>
+<li><a href="Schedule.html">Agenda</a></li>
+<li><a href="Resources.html">Resources</a></li>
+<li><a href="Contact.html">Contact Us</a></li>
+</ul>
+
+<h1> Meet the Team </h1>
+
+<p> Hello! On behalf of the team, we would like to introduce ourselves.</p>
+
+<h2> Aaditya</h2>
+
+<h2> Brady </h2>
+
+<h2> Emmentt </h2>
+
+<h2> Jackson </h2>
+
+<h2> John </h2>
+
+<h2>Julia</h2>
+
+<h2> Prathika </h2>
+
+<h2> Ryker</h2>
+
+<h2> Vijay</h2>
+
+</body>
+
+</HTML>

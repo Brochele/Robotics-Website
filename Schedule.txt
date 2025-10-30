@@ -1,0 +1,27 @@
+<!doctype HTML>
+<html>
+<Head>
+<Title> Our Agenda-Pioneer Red Robotics Team 10262</title>
+<link rel="stylesheet" href="styles2.css">
+<link rel="icon" type="image/x-icon" href="Images/favicon.ico">
+</head>
+
+<body>
+<ul>
+<li><a href="Index2.html">Home</a></li>
+<li><a href="Meet The Team.html">Meet the Team</a></li>
+<li><a href="Schedule.html">Agenda</a></li>
+<li><a href="Resources.html">Resources</a></li>
+<li><a href="Obituary.html">R.I.P.</a></li>
+<li><a href="Contact.html">Contact Us</a></li>
+</ul>
+
+<H1>Our Agenda</h1>
+
+</body>
+
+<footer>
+<H3>Ver. 1.00 Oct. 2025</h3>
+</footer>
+
+</html>
